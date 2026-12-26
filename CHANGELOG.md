@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Symfony 7.x support, with CI testing PHP 8.4 against Symfony 7.4.
+
 ## [2.0.0] - 2026-10-15
 
 This release contains backward compatibility breaks, see [UPGRADE.md](UPGRADE.md).
