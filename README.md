@@ -6,7 +6,7 @@ LexikDataLayerBundle
 [![SensioLabsInsight](https://insight.sensiolabs.com/projects/4d91d8a5-3a7f-423b-9c6f-5c161246a891/mini.png)](https://insight.sensiolabs.com/projects/4d91d8a5-3a7f-423b-9c6f-5c161246a891)
 
 Manipulate the Google Tag Manager Data Layer from your Symfony application. 
-This bundle is compatible with Symfony 5.4 and 6.x, and PHP 7.2.5+.
+This bundle is compatible with Symfony 5.4, 6.x and 7.x, and PHP 7.2.5+.
 Upgrading from 1.x? See [UPGRADE.md](UPGRADE.md) and the [CHANGELOG](CHANGELOG.md).
 
 Installation
