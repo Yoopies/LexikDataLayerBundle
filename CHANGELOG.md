@@ -11,6 +11,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Symfony 7.x support, with CI testing PHP 8.4 against Symfony 7.4.
 
+### Removed
+
+- Support for Symfony < 6.4.
+- Support for PHP < 8.4.
+
 ## [2.0.0] - 2026-10-15
 
 This release contains backward compatibility breaks, see [UPGRADE.md](UPGRADE.md).
