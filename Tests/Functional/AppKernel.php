@@ -2,9 +2,7 @@
 
 namespace Lexik\Bundle\DataLayerBundle\Tests\Functional;
 
-use Composer\InstalledVersions;
 use Symfony\Component\Config\Loader\LoaderInterface;
-use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\HttpKernel\Kernel;
 
 /**
@@ -55,12 +53,5 @@ class AppKernel extends Kernel
     public function registerContainerConfiguration(LoaderInterface $loader): void
     {
         $loader->load(__DIR__.'/config/config.yml');
-
-        // The authenticator manager is opt-in on Symfony 5.4 and always enabled on 6.x
-        if (version_compare(InstalledVersions::getVersion('symfony/security-bundle'), '6.0', '<')) {
-            $loader->load(function (ContainerBuilder $container) {
-                $container->loadFromExtension('security', ['enable_authenticator_manager' => true]);
-            });
-        }
     }
 }
